@@ -1,2 +1,10 @@
-# landing-page-advocacia
-Projeto de landing page para advocacia com foco em design moderno e responsividade
+# Landing Page - Advocacia
+Projeto desenvolvido para cliente real.
+
+🔗Site no ar:
+https://ksmagrojuridico.com.br
+
+Tecnologias utilizadas:
+-HTML
+-CSS
+-JavaScript
